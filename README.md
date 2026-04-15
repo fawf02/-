@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌤️ WeatherNow — Flutter Weather App
 
 A beautiful, feature-rich weather application with multi-language support (EN / RU / KZ).
@@ -165,3 +166,7 @@ Weather descriptions from OpenWeatherMap are also localized (API-level).
 - The app automatically tries GPS at startup, then falls back to your last searched city, then defaults to **Almaty**
 - Favorites are stored locally — no account needed
 - All weather data is from OpenWeatherMap (free tier is sufficient)
+=======
+# -
+СРО
+>>>>>>> ff126c30c0f2d7a7ff80aa7e5ae64959039df6d2
