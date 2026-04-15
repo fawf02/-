@@ -7,7 +7,7 @@ class WeatherService {
   static const String _geoUrl = 'https://api.openweathermap.org/geo/1.0';
 
   // Replace with your OpenWeatherMap API key
-  static const String apiKey = 'afe1bade3c1acef82c204c316a494a41';
+  static const String apiKey = 'YOUR_API_KEY_HERE';
 
   Future<WeatherModel> getWeatherByCity(String city, {String lang = 'en'}) async {
     final url = Uri.parse(
